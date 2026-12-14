@@ -1063,7 +1063,6 @@ h1,h2,h3{ margin:0; font-weight:400; }
   box-shadow:0 10px 26px -10px rgba(0,0,0,.5);
 }
 .presale .btn--primary:hover{ background:#1c110b; }
-.presale__secondary{ margin-top:16px; }
 .presale__note{
   margin-top:1.2em;
   font-size:.85rem;
